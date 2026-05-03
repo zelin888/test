@@ -5,7 +5,7 @@ import os
 # --- 必须先定义这个变量，否则会报 NameError ---
 app = Flask(__name__)
 
-SAVE_PATH = r'D:\website_tools\htdocs\My_Own_Websites'
+SAVE_PATH = r'D:\website_tools\htdocs\My_Own_Websites' #仅为自己机器目录，可自行更换
 
 @app.route('/')
 def index():
